@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WillWeb Chat</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    </head>
+<body>
+
+<div class="chat-container">
+    <div class="chat-header">
+        WillWeb Chat
+    </div>
+    
+    <div id="loader">Atualizando...</div>
+    
+    <div class="chat-messages" id="chatMessages">
+        </div>
+
+    <div class="chat-input-area">
+        <input type="text" id="messageInput" placeholder="Mensagem" onkeypress="handleKeyPress(event)">
+        <button onclick="enviarMensagem()">➤</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
